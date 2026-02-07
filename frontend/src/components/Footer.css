@@ -1,0 +1,18 @@
+.footer {
+  background-color: var(--dark-color);
+  color: white;
+  padding: 2rem 0;
+  margin-top: auto;
+  text-align: center;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-subtitle {
+  color: var(--gray-color);
+  font-size: 0.9rem;
+}
